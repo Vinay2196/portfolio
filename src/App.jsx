@@ -64,7 +64,7 @@ const LinkedinIcon = ({ className = 'w-4 h-4' }) => (
 const PERSONAL_INFO = {
   name: 'Vinay Rakeshkumar Dhobi',
   shortName: 'Vinay Dhobi',
-  role: 'Senior PHP & Backend Developer',
+  role: 'Nodejs Developer/Full Stack Developer',
   subRole: 'Node.js, MySQL Optimization & AI Workflow Automation',
   tagline:
     'Architecting high-throughput backend APIs, optimizing heavy relational databases, and building intelligent workflow automations with 5+ years of production experience.',
@@ -83,7 +83,7 @@ const PERSONAL_INFO = {
 const METRICS = [
   {
     value: '5+ Yrs',
-    label: 'Backend Engineering',
+    label: 'Nodejs Developer/ Backend Engineering',
     detail: 'PHP (Core, Laravel), Node.js & MVC architectures'
   },
   {
@@ -374,7 +374,7 @@ const SKILL_GROUPS = [
 
 const EXPERIENCE = [
   {
-    role: 'Freelance Senior PHP & Full-Stack Developer',
+    role: 'Freelance - PHP & Full-Stack Developer',
     company: 'Independent Consulting & Automation',
     period: 'May 2025 — Present',
     location: 'Remote (India & Global Clients)',
@@ -386,7 +386,7 @@ const EXPERIENCE = [
     ]
   },
   {
-    role: 'Senior Backend Engineer',
+    role: 'Senior Backend Engineer/ Nodejs Developer',
     company: 'Groovy Technoweb Pvt. Ltd.',
     period: 'Aug 2021 — Apr 2025',
     location: 'Nadiad, Gujarat, India',
@@ -525,7 +525,7 @@ export default function App() {
                 {PERSONAL_INFO.shortName}
               </span>
               <span className="text-[11px] font-mono text-emerald-400">
-                Backend Engineer/Full Stack Developer
+                Nodejs Developer/ Full Stack Developer
               </span>
             </div>
           </button>
@@ -637,7 +637,7 @@ export default function App() {
             <div className="lg:col-span-7 space-y-6">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 text-xs font-medium">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                Available for Senior Backend / Full-Stack Roles (India & Remote)
+                Available for Nodejs Developer / Full-Stack Roles (India & Remote)
               </div>
 
               <div className="space-y-3">
@@ -1142,8 +1142,8 @@ export default function App() {
                       onChange={(e) => setFormState({ ...formState, requirement: e.target.value })}
                       className="w-full bg-slate-950 border border-slate-800 focus:border-emerald-500 rounded-xl px-4 py-2.5 text-sm text-white focus:outline-none transition-colors"
                     >
-                      <option value="Senior Backend / Full-Time Role (India / Remote)">
-                        Senior Backend / Full-Time Role (India / Remote)
+                      <option value="Nodejs Developer / Full-Time Role (India / Remote)">
+                        Nodejs Developer / Full-Time Role (India / Remote)
                       </option>
                       <option value="Relocation / On-Site Opportunity (India)">
                         Relocation / On-Site Opportunity (India)
